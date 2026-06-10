@@ -1,0 +1,10 @@
+{
+  "name": "Perennial Wellness (Jervois Road) Defect Reporting System",
+  "description": "Defect Reporting Web App for Perennial Wellness (Jervois Road), Singapore. Supports offline state, photo upload, and Google Sheets integration.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
